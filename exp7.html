@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Navigation Menu</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            border: 2px solid gray;
+            padding: 10px;
+        }
+
+        /* Block element */
+        header {
+            display: block;
+            background: linear-gradient(to right, lightgray, darkgray, lightgray);
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Inline element */
+        header span {
+            display: inline;
+            color: red;
+        }
+
+        /* Navigation links */
+        nav a {
+            padding: 8px;
+            margin: 5px;
+            text-decoration: none;
+            color: black;
+            float: left;               /* float property */
+            background-color: lightblue;
+        }
+
+        /* Second menu is green */
+        nav + nav a {
+            background-color: lightgreen;
+        }
+
+        /* Clear property */
+        hr {
+            clear: both;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        My <span>Website</span> Navigation
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <hr>
+
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Profile</a>
+        <a href="#">Messages</a>
+        <a href="#">Logout</a>
+    </nav>
+
+    <hr>
+
+</body>
+</html>
